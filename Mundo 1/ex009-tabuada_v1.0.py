@@ -1,4 +1,4 @@
-# Exercício 009 - Tabuada
+# Exercício 009 - Tabuada V1.0
 # Faça um programa que leia um número Inteiro qualquer e mostre na tela a sua tabuada.
 
 n = int(input('Digite um número para ver sua tabuada: '))
