@@ -33,9 +33,12 @@ for i in range(1,5):
 media = soma_idades / 4
 
 print('-' * 40)
+print(f'A média de idade do grupo é de {media:.0f} anos.')
 if velho:
-	print(f'A média de idade do grupo é de {media:.0f} anos.')
+	print(f'O Homem mais velho tem {maior_idade} anos e se chama {velho}.')
 else:
 	print('Não há homens no grupo.')
-print(f'O Homem mais velho tem {maior_idade} anos e se chama {velho}.')
-print(f'{menos20} Mulher(es) tem menos de 20 anos.')
+if menos20 != 0:
+	print(f'{menos20} Mulher(es) tem menos de 20 anos.')
+else:
+	print('Não há mulheres com menos de 20 anos no grupo.')
