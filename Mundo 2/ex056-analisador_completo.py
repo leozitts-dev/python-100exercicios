@@ -23,7 +23,7 @@ for i in range(1,5):
 	soma_idades = soma_idades + idade
 	sexo = str(input('Sexo [M/F]:')).strip().upper()
 	while sexo != 'M' and sexo != 'F':
-		sexo = str(input('Opção de Sexo inválida! Tente novamente.\nDigite o Sexo correspondente [M/F]: : ')).upper()
+		sexo = str(input('Opção de Sexo inválida! Tente novamente.\nDigite o Sexo correspondente [M/F]: : ')).strip().upper()
 	if sexo == 'M' and idade > maior_idade:
 		maior_idade = idade
 		velho = nome
@@ -33,6 +33,9 @@ for i in range(1,5):
 media = soma_idades / 4
 
 print('-' * 40)
-print(f'A média de idade do grupo é de {media:.0f} anos.')
+if velho:
+	print(f'A média de idade do grupo é de {media:.0f} anos.')
+else:
+	print('Não há homens no grupo.')
 print(f'O Homem mais velho tem {maior_idade} anos e se chama {velho}.')
 print(f'{menos20} Mulher(es) tem menos de 20 anos.')
