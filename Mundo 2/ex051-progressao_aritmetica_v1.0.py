@@ -1,4 +1,4 @@
-# Exercício 051 - Progressão Aritmética
+# Exercício 051 - Progressão Aritmética V1.0
 # Desenvolva um programa que leia o primeiro termo e a razão de uma Progressão Aritmética. No final, mostre os 10 primeiros termos dessa progressão.
 
 print('=' * 30)
